@@ -37,7 +37,9 @@
       "releaseTag": "files",
       "asset": "Bubble-Launcher-1.2.1-arm64-v8a.apk",
       "contentType": "application/octet-stream",
-      "category": "启动器"
+      "category": "启动器",
+      "license": "GPL-3.0",
+      "sourceUrl": "https://github.com/swan3146/Bubble-Launcher"
     }
   ]
 }
