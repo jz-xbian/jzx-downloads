@@ -16,7 +16,7 @@
       "id": "PCL-FE-1.4.3.exe",
       "name": "PCL-FE-1.4.3.exe",
       "size": 15629312,
-      "description": "PCL FE 1.4.3，Windows 版 Minecraft 启动器（基于 PCL2 的非官方分支），单文件便携，需 .NET Framework 4.8。",
+      "description": "PCL FE 1.4.3，作者泡泡，Windows 版 Minecraft 启动器（基于 PCL2 的非官方分支），单文件便携，需 .NET Framework 4.8。",
       "sha256": "77200cc61f917fb9f27e5a09c15840270102e68cd1dc1632c3b8716fa096782f",
       "md5": "08ac1c1cc9647c789bf1b8566ff985c8",
       "source": "release",
