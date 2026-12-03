@@ -42,6 +42,20 @@
       "category": "启动器",
       "license": "GPL-3.0",
       "sourceUrl": "https://github.com/swan3146/Bubble-Launcher"
+    },
+    {
+      "id": "Advanced-Door-Crafting-v1.1.zip",
+      "name": "Advanced-Door-Crafting-v1.1.zip",
+      "size": 50898,
+      "description": "更高级的活板门 1.1，Minecraft 数据包。木门可合成两扇同材质活板门，两扇竖着叠放的同材质活板门也能合回一门。覆盖 12 种木头，只需放进存档的 datapacks 文件夹，无需客户端模组。",
+      "sha256": "f8920a1beb6307db9ca6184aa81d418639d73a01c3c1eb1a31266e8e442a0e81",
+      "md5": "8102e4610b28443b8c4ac0378eb169db",
+      "source": "release",
+      "releaseTag": "files",
+      "asset": "Advanced-Door-Crafting-v1.1.zip",
+      "contentType": "application/zip",
+      "category": "数据包",
+      "license": "可自由使用、修改和再分发"
     }
   ]
 }
