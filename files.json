@@ -24,7 +24,9 @@
       "source": "release",
       "releaseTag": "files",
       "asset": "PCL-FE-1.4.3.exe",
-      "contentType": "application/octet-stream"
+      "contentType": "application/octet-stream",
+      "license": "PCL 分发有限许可",
+      "sourceUrl": "https://github.com/swan3146/PCL-FE"
     },
     {
       "id": "Bubble-Launcher-1.2.1-arm64-v8a.apk",
