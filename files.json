@@ -25,6 +25,19 @@
       "releaseTag": "files",
       "asset": "PCL-FE-1.4.3.exe",
       "contentType": "application/octet-stream"
+    },
+    {
+      "id": "Bubble-Launcher-1.2.1-arm64-v8a.apk",
+      "name": "Bubble-Launcher-1.2.1-arm64-v8a.apk",
+      "size": 403464842,
+      "description": "Bubble Launcher 1.2.1，作者泡泡，Android（arm64）版 Minecraft 启动器（基于 Zalith Launcher 2 的非官方分支）。",
+      "sha256": "72b5cf6ac06283e459b1733b83d22a3d354ce86995e1f820c04a8b1584e11614",
+      "md5": "db353292345a74ce231db0c17c31b680",
+      "source": "release",
+      "releaseTag": "files",
+      "asset": "Bubble-Launcher-1.2.1-arm64-v8a.apk",
+      "contentType": "application/octet-stream",
+      "category": "启动器"
     }
   ]
 }
