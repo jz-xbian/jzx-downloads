@@ -1,0 +1,16 @@
+{
+  "files": [
+    {
+      "id": "Internal-25.xz",
+      "name": "Internal-25.xz",
+      "size": 38663764,
+      "description": "Bubble Launcher 用的 Java 25 运行时。从 Zalith Launcher 2.9 附带的 JRE 25.0.5.1（arm64）提取，重新打包后可供 Bubble 导入。",
+      "sha256": "cadee11ae3d7b843a224c6b8066a01440305b5f8f46d9e52192c33984885f0e9",
+      "md5": "b878ef2b439c69875a72b5666350df28",
+      "source": "release",
+      "releaseTag": "files",
+      "asset": "Internal-25.xz",
+      "contentType": "application/x-xz"
+    }
+  ]
+}
