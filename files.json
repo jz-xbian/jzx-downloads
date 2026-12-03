@@ -56,6 +56,58 @@
       "contentType": "application/zip",
       "category": "数据包",
       "license": "可自由使用、修改和再分发"
+    },
+    {
+      "id": "Jchat-1.2.1.apk",
+      "name": "Jchat-1.2.1.apk",
+      "size": 37124,
+      "description": "Jchat 安卓客户端 1.2.1",
+      "sha256": "eff48784b78e8745e8f310e7dd6cc676eb3a37b752a063484ba4882e00f7d47e",
+      "md5": "3f677fa2b1cffab020cd3b6ac2ee25a8",
+      "source": "release",
+      "releaseTag": "files",
+      "asset": "Jchat-1.2.1.apk",
+      "contentType": "application/octet-stream",
+      "category": "聊天"
+    },
+    {
+      "id": "Jchat-Setup-1.2.1.exe",
+      "name": "Jchat-Setup-1.2.1.exe",
+      "size": 100252493,
+      "description": "Jchat Windows 客户端 1.2.1",
+      "sha256": "1cefb6609c0404bee8bcc6f133609866ba188d3c3968168cc8d8ed94c39e1608",
+      "md5": "e9f3c61e775ea4a65e6e0ba515842c94",
+      "source": "release",
+      "releaseTag": "files",
+      "asset": "Jchat-Setup-1.2.1.exe",
+      "contentType": "application/octet-stream",
+      "category": "聊天"
+    },
+    {
+      "id": "Jchat-Mac-1.2.1-arm64.zip",
+      "name": "Jchat-Mac-1.2.1-arm64.zip",
+      "size": 106301937,
+      "description": "Jchat Mac 客户端 1.2.1（Apple 芯片）",
+      "sha256": "0c50acc00042fadad33c1d6fc96095bebc9f64add07fd81382d494a217a8a964",
+      "md5": "c06ee85a3246cae0ab0d53c20978c720",
+      "source": "release",
+      "releaseTag": "files",
+      "asset": "Jchat-Mac-1.2.1-arm64.zip",
+      "contentType": "application/zip",
+      "category": "聊天"
+    },
+    {
+      "id": "Jchat-Mac-1.2.1-x64.zip",
+      "name": "Jchat-Mac-1.2.1-x64.zip",
+      "size": 111037265,
+      "description": "Jchat Mac 客户端 1.2.1（Intel）",
+      "sha256": "e7cc3568148eec31edb085df61f0fbb627fb1876d08b4bfabf8a16880a3874f4",
+      "md5": "f68f89116112dd65abfb03a4a259d062",
+      "source": "release",
+      "releaseTag": "files",
+      "asset": "Jchat-Mac-1.2.1-x64.zip",
+      "contentType": "application/zip",
+      "category": "聊天"
     }
   ]
 }
