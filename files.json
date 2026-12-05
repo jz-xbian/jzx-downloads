@@ -145,7 +145,8 @@
       "releaseTag": "files",
       "asset": "server1-world-2026-12-01.zip",
       "contentType": "application/zip",
-      "category": "存档"
+      "category": "存档",
+      "locked": true
     }
   ]
 }
