@@ -120,6 +120,19 @@
       "releaseTag": "files",
       "asset": "Jchat-Mac-1.2.1-x64.zip",
       "contentType": "application/zip"
+    },
+    {
+      "id": "26.2fabirc mod.zip",
+      "name": "26.2fabirc mod.zip",
+      "size": 31569770,
+      "description": "Minecraft 26.2 Fabric 模组包，含 Fabric API、钠、光影、小地图、投影等",
+      "sha256": "55bd01a26a6703325136c1eac2708d010385e4e6f05950f33cb4c4857de22ad7",
+      "md5": "58da07fe2d1ba871a5e7d1d2f73854e9",
+      "source": "release",
+      "releaseTag": "files",
+      "asset": "26.2fabirc.mod.zip",
+      "contentType": "application/zip",
+      "category": "模组"
     }
   ]
 }
