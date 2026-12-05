@@ -133,6 +133,19 @@
       "asset": "26.2fabirc.mod.zip",
       "contentType": "application/zip",
       "category": "模组"
+    },
+    {
+      "id": "server1-world-2026-12-01.zip",
+      "name": "server1-world-2026-12-01.zip",
+      "size": 1420188177,
+      "description": "Minecraft server1 Fabric 服世界存档备份（2026-12-01）",
+      "sha256": "4042bb8532b9e860825584fca7607b01354fbc147e297f7c4e785e50cc633c24",
+      "md5": "ed108e02f5805912fe09d389b44c1bf2",
+      "source": "release",
+      "releaseTag": "files",
+      "asset": "server1-world-2026-12-01.zip",
+      "contentType": "application/zip",
+      "category": "存档"
     }
   ]
 }
